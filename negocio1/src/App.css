@@ -1,0 +1,26 @@
+*{
+  box-sizing: border-box;
+}
+
+
+.App{
+  display: flex;
+}
+
+
+
+header{
+  border:green 2px solid;
+}
+
+nav{
+  border:orange 2px solid;
+}
+
+main{
+  border:purple 2px solid;
+}
+
+footer{
+  border:red 2px solid;
+}

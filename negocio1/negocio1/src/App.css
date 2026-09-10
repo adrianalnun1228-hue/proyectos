@@ -1,0 +1,107 @@
+.App {
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.App-logo {
+  height: 2em;
+  width: 2em;
+  pointer-events: none;
+
+  color: red (248,30,130);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: rgb(220, 16, 16);
+  min-height: 10%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: left;
+  font-size: calc(10px + 2vmin);
+  color: black
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.menu_principal{
+  /*Ajustes del contenedor del menu*/
+  height: auto;
+
+  background-color: rgb(255, 153, 0);
+
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+  padding: 0 0.5em 0 0;
+
+}
+
+.menu_principal ul{
+   /*Ajustes de los items del menu*/
+  list-style: none;
+  float: left;
+
+  display: flex;
+  flex-direction: row;
+}
+
+.menu_principal ul li a{
+  /*Ajustes de cada boton del menu*/
+
+  text-decoration: none;
+
+  background-color: bisque;
+  margin: 2em;
+  padding: .1em;
+  color: black;
+}
+
+.menu_principal ul li a:hover{
+  /*Ajustes al pasar el mouse sobre el boton del menu*/
+  background-color: palevioletred;
+  color: black;
+
+}
+
+/*Ajustes de diseño del componente login*/
+
+.login{
+  display: flex;
+  flex-direction: column;
+
+  margin: 1em;
+  padding: 1em;
+
+}
+
+.login div{
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.login div:hover{
+  background-color: aquamarine;
+}
