@@ -1,0 +1,207 @@
+/* GENERAL */
+
+.index {
+    background-color: #121212;
+    color: white;
+    text-align: center;
+    font-family: 'Merriweather', sans-serif;
+}
+
+
+/* INICIO */
+
+.inicio {
+    background-color: #1E1E1E;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.imagen-inicio img {
+    width: 600px;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.contenido-inicio {
+    max-width: 450px;
+}
+
+.inicio h1 {
+    font-size: 35px;
+}
+
+.inicio p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* BOTONES */
+
+.boton-principal {
+    background-color: #DC1010;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.boton-secundario {
+    background-color: #DC1010;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+
+/* SERVICIOS */
+
+.servicios {
+    padding: 40px 20px;
+}
+
+.servicios h2,
+.planes h2,
+.galeria h2,
+.elegirnos h2,
+.contacto h2 {
+    color: white;
+    margin-bottom: 30px;
+}
+
+.contenedor-servicios {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.servicio {
+    background-color: #252525;
+    border: 1px solid #3A3A3A;
+    border-radius: 10px;
+    padding: 25px;
+    width: 220px;
+}
+
+.servicio h3 {
+    color: #DC1010;
+}
+
+.servicio p {
+    color: #DDDDDD;
+}
+
+
+/* PLANES */
+
+.planes {
+    background-color: #1E1E1E;
+    padding: 40px 20px;
+}
+
+.contenedor-planes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.plan {
+    background-color: #252525;
+    border: 1px solid #DC1010;
+    border-radius: 10px;
+    padding: 25px;
+    width: 230px;
+}
+
+.plan h3 {
+    color: #DC1010;
+}
+
+.plan h2 {
+    font-size: 23px;
+}
+
+.plan p {
+    margin: 5px 0;
+}
+
+.plan a {
+    display: inline-block;
+    background-color: #DC1010;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+
+/* GALERÍA */
+
+.galeria {
+    padding: 40px 20px;
+}
+
+.galeria-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* ELEGIRNOS */
+
+.elegirnos {
+    background-color: #1E1E1E;
+    padding: 40px 20px;
+}
+
+
+/* CONTACTO */
+
+.contacto {
+    padding: 40px 20px;
+    line-height: 2;
+}
+
+
+/* CELULARES */
+
+@media (max-width: 768px) {
+
+    .inicio {
+        flex-direction: column;
+        padding: 30px 15px;
+    }
+
+    .imagen-inicio img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .contenido-inicio {
+        width: 100%;
+    }
+
+    .galeria img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}

@@ -1,0 +1,473 @@
+.App {
+  text-align: center;
+  color: white;
+  background-color: #1E1E1E;
+
+  .App {
+    min-height: 100vh;
+    box-sizing: border-box;
+    justify-content: flex-start;
+}
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: 'Merriweather', sans-serif;
+}
+
+.App-logo {
+  height: 2em;
+  width: 2em;
+  pointer-events: none;
+
+  color: #E63946 (248,30,130);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 0s linear;
+  }
+}
+
+.App-header {
+  background-color: rgb(220, 16, 16);
+  min-height: 10%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: left;
+  font-size: calc(10px + 2vmin);
+  color: white
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.menu_principal{
+  /*Ajustes del contenedor del menu*/
+  height: auto;
+
+  background-color: #1E1E1E(255, 153, 0);
+
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+  padding: 0 0.5em 0 0;
+
+}
+
+.menu_principal ul{
+   /*Ajustes de los items del menu*/
+  list-style: none;
+  float: left;
+
+  display: flex;
+  flex-direction: row;
+}
+
+.menu_principal ul li a{
+  /*Ajustes de cada boton del menu*/
+
+  text-decoration: none;
+
+  background-color: #1E1E1E;
+  margin: 2em;
+  padding: .1em;
+  color: white;
+}
+
+.menu_principal ul li a:hover{
+  /*Ajustes al pasar el mouse sobre el boton del menu*/
+  background-color: rgb(220, 16, 16);
+  color: #1E1E1E;
+
+}
+
+/*Ajustes de diseño del componente login*/
+
+.login{
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 60px;
+  max-width: 1000px;
+  border-radius: 10px;
+  margin: 40px;
+  padding: 0px;
+  
+}
+
+/* TITULOS */
+
+.login h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.login h2 {
+    color: rgb(220, 16, 16);
+}
+
+.login p {
+    color: white;
+}
+
+/* IMAGEN */
+
+.imagen-login {
+    width: 50%;
+}
+
+.imagen-login img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+}
+
+/* FORMULARIO */
+
+.formulario-login {
+    width: 50%;
+    padding: 40px;
+    text-align: center;
+}
+
+.formulario-login h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.formulario-login h2 {
+    color: rgb(220, 16, 16);
+}
+
+.formulario-login p {
+    color: white;
+}
+
+/* CAMPOS */
+
+.formulario-login .form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 10px 0;
+}
+
+.formulario-login label {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.formulario-login input {
+    width: 100%;
+    padding: 12px;
+    background-color: #1E1E1E;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+/* BOTON */
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(220, 16, 16);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* REGISTRO */
+
+.registro-login {
+    margin-top: 20px;
+}
+
+.registro-login a {
+    color: white;
+    text-decoration: none;
+}
+
+.login div{
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.login div:hover{
+  background-color: #DC1010;
+}
+
+/* REGISTRO */
+
+.registro {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: #1E1E1E;
+}
+
+.registro-tarjeta {
+    width: 450px;
+    padding: 30px;
+    background-color: #292929;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.registro-tarjeta h1 {
+    color: rgb(220, 16, 16);
+}
+
+.registro-tarjeta h2 {
+    color: white;
+}
+
+.registro-descripcion {
+    color: #ccc;
+}
+
+/* CAMPOS */
+
+.registro-campo {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.registro-campo label {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.registro-campo input {
+    padding: 10px;
+    background-color: #1E1E1E;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+/* BOTÓN */
+
+.btn-registro {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(220, 16, 16);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* VOLVER AL LOGIN */
+
+.registro-volver {
+    color: white;
+    margin-top: 20px;
+}
+
+.registro-volver button {
+    display: block;
+    margin: 10px auto;
+    color: rgb(220, 16, 16);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* MENSAJES */
+
+.registro-mensaje.ok {
+    color: lightgreen;
+}
+
+.registro-mensaje.error {
+    color: #ff5555;
+}
+
+/* PERFIL */
+
+.perfil {
+    min-height: 75vh;
+    padding: 30px;
+    background-color: #1E1E1E;
+    text-align: center;
+}
+
+.perfil h1 {
+    color: rgb(220, 16, 16);
+    margin-bottom: 15px;
+}
+
+.perfil h2 {
+    color: white;
+}
+
+.perfil-descripcion {
+    color: #ccc;
+}
+
+/* TARJETAS */
+
+.opciones-perfil .opcion {
+    width: 280px;
+    padding: 20px;
+    background-color: #292929;
+    border-radius: 10px;
+    color: white;
+}
+
+.opciones-perfil .opcion h3 {
+    color: rgb(220, 16, 16);
+    margin-bottom: 20px;
+}
+
+.opciones-perfil .opcion p {
+    margin: 12px 0;
+}
+
+/* CERRAR SESIÓN */
+
+.btn-cerrar {
+    padding: 10px 25px;
+    background-color: rgb(220, 16, 16);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-cerrar:hover {
+    background-color: #a90000;
+}
+
+/* MENSAJE DE ERROR */
+
+.perfil-error {
+    color: #ff5555;
+}
+
+html, body, #root {
+    min-height: 100%;
+    margin: 0;
+    background-color: #1E1E1E;
+}
+
+.App {
+    min-height: 100vh;
+    background-color: #1E1E1E;
+}
+
+/* TIENDA */
+
+.tienda {
+    min-height: 75vh;
+    padding: 30px;
+    background-color: #1E1E1E;
+    text-align: center;
+}
+
+.tienda h1 {
+    color: rgb(220, 16, 16);
+}
+
+.tienda p {
+    color: white;
+}
+
+.productos-tienda {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.producto-tarjeta {
+    width: 250px;
+    padding: 20px;
+    background-color: #292929;
+    border-radius: 10px;
+    color: white;
+}
+
+.producto-tarjeta h3 {
+    color: rgb(220, 16, 16);
+}
+
+.producto-tarjeta h4 {
+    color: white;
+}
+/* CONTENEDOR DE LA TIENDA */
+.tienda {
+    min-height: 75vh;
+    padding: 30px;
+    background-color: #1E1E1E;
+    text-align: center;
+}
+
+.tienda h1 {
+    color: white;
+}
+
+.tienda > p {
+    color: white;
+}
+
+/* CUADRÍCULA DE PRODUCTOS */
+.productos-tienda {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 250px));
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+/* TARJETA DE CADA PRODUCTO */
+.producto-tarjeta {
+    background-color: #292929;
+    border: 2px solid #dc1010;
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s;
+}
+
+.producto-tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+.producto-tarjeta h3 {
+    color: #dc1010;
+    margin-bottom: 15px;
+}
+
+.producto-tarjeta h4 {
+    color: white;
+    font-weight: bold;
+}
+
+.producto-tarjeta p {
+    color: #ddd;
+}
